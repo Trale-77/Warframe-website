@@ -1,0 +1,47 @@
+{
+  "itemName": "Protea",
+  "itemSlug": "protea",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/protea-3b819d8a56.png",
+  "builds": [
+    {
+      "id": "protea-support",
+      "name": "Temporal Anchor — Self-Sufficient Support",
+      "role": ["Support", "DPS", "Utility"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Deploy dispensary for infinite ammo and health/energy orbs. Temporal Anchor rewinds your health, energy, and position — a get-out-of-jail-free card.",
+      "description": "Protea is a Swiss Army knife support frame. Her Dispensary creates a supply pod that regularly drops health orbs, energy orbs, and ammo restores — making resource management trivial for the whole squad. Temporal Anchor records your state and then rewinds you to that state on activation (or when you die), essentially granting a free revive while dealing a massive burst of damage. She works great solo or in a team.",
+      "strengths": [
+        "Dispensary provides infinite ammo, health, and energy",
+        "Temporal Anchor provides a built-in free revive",
+        "Blaze Artillery deals significant turret DPS",
+        "Self-sufficient — doesn't need other support frames"
+      ],
+      "weaknesses": [
+        "Temporal Anchor requires good timing to maximize",
+        "Dispensary has a placement limit",
+        "Less burst damage than dedicated DPS frames"
+      ],
+      "modLoadout": {
+        "totalCost": 68,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Vitality", "rank": 10, "maxRank": 10, "description": "+440% Health", "polarity": "Vazarin", "cost": 14 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Blessing", "rank": 5, "description": "On Health Orb pickup, gain +180 Max Health for 60s, stacking up to 900" }
+        ]
+      }
+    }
+  ]
+}

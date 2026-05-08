@@ -1,0 +1,47 @@
+{
+  "itemName": "Khora Prime",
+  "itemSlug": "khora-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/khora-prime-3e1d5278d5.png",
+  "builds": [
+    {
+      "id": "khora-farming",
+      "name": "Pilfering Strangledome — Best Farming",
+      "role": ["Support", "DPS", "Utility"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Cast Strangledome to suspend enemies, then kill them while suspended. With Pilfering Dome augment, all kills inside the dome have a bonus loot roll — double Nekros.",
+      "description": "Khora Prime with the Pilfering Strangledome augment is arguably the best farming frame for index, defense, and survival missions. Strangledome suspends all enemies in range and deals damage over time. Any enemy killed inside has a chance at an additional loot roll, similar to Nekros but affecting all drops. Venari (her companion cat) can be ordered to attack or heal, providing additional DPS or sustain.",
+      "strengths": [
+        "Pilfering Strangledome doubles loot drops from suspended enemies",
+        "Strangledome provides CC and passive DPS",
+        "Venari provides additional DPS or healing",
+        "High range captures entire rooms in one cast"
+      ],
+      "weaknesses": [
+        "Requires the Pilfering Dome augment mod",
+        "Low personal survivability without tank mods",
+        "Strangledome can block line of sight"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Pilfering Strangledome", "rank": 3, "maxRank": 3, "description": "Strangledome has a 65% chance to yield additional loot from enemies", "polarity": "Naramon", "cost": 6 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Overextended", "rank": 5, "maxRank": 5, "description": "+90% Ability Range, -60% Ability Strength", "polarity": "Naramon", "cost": 9 },
+          { "name": "Augur Reach", "rank": 5, "maxRank": 5, "description": "+30% Ability Range", "polarity": "Madurai", "cost": 9 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 }
+        ],
+        "exilusSlot": { "name": "Cunning Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Range", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Blessing", "rank": 5, "description": "On Health Orb pickup, gain +180 Max Health for 60s, stacking up to 900" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "itemName": "Cedo",
+  "itemSlug": "cedo",
+  "itemCategory": "Primary",
+  "imageUrl": "https://cdn.warframestat.us/img/cedo-1a2b3c4d5e.png",
+  "builds": [
+    {
+      "id": "cedo-status-nuke",
+      "name": "Status Shotgun — Crowd Clear",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Shoot the alt-fire orb into a crowd, then detonate with primary fire. The orb strips status from all hit enemies and detonates with bonus damage per unique status. Stack as many status types as possible.",
+      "description": "The Cedo is Lavos's signature shotgun with a unique mechanic: its alt-fire launches an adhesive orb, and primary fire detonates it dealing bonus damage per unique status effect on enemies hit. With 100% base status chance on its alt-fire, it stacks every element instantly. The detonation then deals massive bonus damage amplified by Condition Overload. This is one of the strongest status-based weapons in the game.",
+      "strengths": [
+        "100% status chance on alt-fire orb",
+        "Detonation deals bonus damage per unique status",
+        "Chains damage between clustered enemies",
+        "Excellent AoE clear for dense missions"
+      ],
+      "weaknesses": [
+        "Alt-fire + detonate combo requires two inputs",
+        "Orb has a short adhesion time",
+        "Less effective against spread-out single targets"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "slots": [
+          { "name": "Galvanized Hell", "rank": 10, "maxRank": 10, "description": "+110% Multishot, +10% per kill (stacks to 12)", "polarity": "Madurai", "cost": 14 },
+          { "name": "Galvanized Savvy", "rank": 10, "maxRank": 10, "description": "+110% Status Chance, bonus after status proc kill", "polarity": "Naramon", "cost": 14 },
+          { "name": "Primed Point Blank", "rank": 10, "maxRank": 10, "description": "+165% Shotgun Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Primed Charged Shell", "rank": 10, "maxRank": 10, "description": "+165% Electricity Damage", "polarity": "Naramon", "cost": 14 },
+          { "name": "Contagious Spread", "rank": 5, "maxRank": 5, "description": "+60% Heat Damage, spreads on death", "polarity": "Naramon", "cost": 9 },
+          { "name": "Chilling Grasp", "rank": 5, "maxRank": 5, "description": "+60% Cold, +60% Status Chance", "polarity": "None", "cost": 9 },
+          { "name": "Pathogen Rounds", "rank": 5, "maxRank": 5, "description": "+90% Toxin Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Blaze", "rank": 5, "maxRank": 5, "description": "+60% Heat, +60% Fire Rate", "polarity": "None", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Terminal Velocity", "rank": 5, "maxRank": 5, "description": "+90% Projectile Speed", "polarity": "None", "cost": 9 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

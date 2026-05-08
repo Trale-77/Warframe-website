@@ -1,0 +1,43 @@
+{
+  "itemName": "Glaive Prime",
+  "itemSlug": "glaive-prime",
+  "itemCategory": "Melee",
+  "imageUrl": "https://cdn.warframestat.us/img/glaive-prime-c9e3f0a176.png",
+  "builds": [
+    {
+      "id": "glaive-prime-heavy-attack",
+      "name": "Heavy Attack Glaive — Spin to Win",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Expert",
+      "formaCount": 5,
+      "playstyle": "Throw the Glaive with heavy attack and it bounces between enemies dealing damage. While it's in the air, swap to a primary/secondary for damage. Combo window extends while Glaive is airborne.",
+      "description": "Glaive Prime is the strongest thrown melee weapon in Warframe. A charged heavy throw deals massive AoE damage to every enemy the Glaive ricochets through. The Glaive can be detonated mid-air (switch to gun while thrown) for a massive AoE explosion. With Blood Rush and Weeping Wounds, each bounce applies multiple status effects and crits. Combine with the Volatile Quick Return stance and True Punishment augment for devastating results.",
+      "strengths": [
+        "Thrown heavy attack bounces between 7+ enemies",
+        "Can be detonated for massive AoE while keeping combo",
+        "Combo counter doesn't reset while Glaive is in flight",
+        "Exceptional range on throws"
+      ],
+      "weaknesses": [
+        "Complex playstyle requiring muscle memory",
+        "Bounces can be unpredictable in tight spaces",
+        "High forma investment for optimal polarities"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "slots": [
+          { "name": "Blood Rush", "rank": 5, "maxRank": 5, "description": "+40% Critical Chance per Combo Multiplier tier", "polarity": "Naramon", "cost": 9 },
+          { "name": "Weeping Wounds", "rank": 5, "maxRank": 5, "description": "+20% Status Chance per Combo Multiplier", "polarity": "Naramon", "cost": 9 },
+          { "name": "Organ Shatter", "rank": 5, "maxRank": 5, "description": "+90% Critical Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Condition Overload", "rank": 3, "maxRank": 3, "description": "+120% Damage per unique Status on target", "polarity": "Madurai", "cost": 11 },
+          { "name": "Primed Fever Strike", "rank": 10, "maxRank": 10, "description": "+165% Toxin Damage", "polarity": "Naramon", "cost": 14 },
+          { "name": "Voltaic Strike", "rank": 5, "maxRank": 5, "description": "+60% Electricity, +60% Status Chance", "polarity": "None", "cost": 9 },
+          { "name": "Volatile Quick Return", "rank": 5, "maxRank": 5, "description": "+100% Thrown Damage, -1 Bounce, detonation on weapon switch", "polarity": "Naramon", "cost": 9 },
+          { "name": "Amalgam Organ Shatter", "rank": 5, "maxRank": 5, "description": "+85% Critical Damage, +50% Heavy Attack Wind-Up Speed", "polarity": "Madurai", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Drifting Contact", "rank": 3, "maxRank": 3, "description": "+4s Combo Duration", "polarity": "None", "cost": 4 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

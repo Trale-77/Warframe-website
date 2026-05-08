@@ -1,0 +1,47 @@
+{
+  "itemName": "Nekros Prime",
+  "itemSlug": "nekros-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/nekros-prime-b31a6d748b.png",
+  "builds": [
+    {
+      "id": "nekros-desecrate-loot",
+      "name": "Desecrate Loot Master",
+      "role": ["Support", "Utility"],
+      "difficulty": "Beginner",
+      "formaCount": 2,
+      "playstyle": "Kill enemies with a weapon or Shadows, then toggle Desecrate to force extra loot drops from corpses.",
+      "description": "Nekros Prime is the best farming frame in Warframe thanks to Desecrate, which forces each corpse to roll for loot again. With high range, each cast hits many corpses in a large area. Soul Punch can split enemies to create more corpses for Desecrate. Terrify strips armor to help your team deal damage in Steel Path. This build is essential for any farming squad.",
+      "strengths": [
+        "Best loot-farming frame in the game",
+        "Terrify provides armor strip (up to 100% with high strength)",
+        "Shadows of the Dead creates a small army of allied undead",
+        "Low investment — works well even with basic mods"
+      ],
+      "weaknesses": [
+        "Low personal damage",
+        "Desecrate requires corpses — useless vs Corpus",
+        "Shadows die quickly at high enemy levels"
+      ],
+      "modLoadout": {
+        "totalCost": 60,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Overextended", "rank": 5, "maxRank": 5, "description": "+90% Ability Range, -60% Ability Strength", "polarity": "Naramon", "cost": 9 },
+          { "name": "Augur Reach", "rank": 5, "maxRank": 5, "description": "+30% Ability Range", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Health Conversion", "rank": 3, "maxRank": 3, "description": "Each health orb gives +450 Armor, stacking 3 times", "polarity": "Naramon", "cost": 9 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 },
+          { "name": "Intensify", "rank": 5, "maxRank": 5, "description": "+30% Ability Strength", "polarity": "Madurai", "cost": 9 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 }
+        ],
+        "exilusSlot": { "name": "Equilibrium", "rank": 5, "maxRank": 5, "description": "Health orbs restore Energy and vice versa", "polarity": "None", "cost": 6 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Grace", "rank": 5, "description": "6% chance on being hit to regenerate 4% Health per second for 9s" }
+        ]
+      }
+    }
+  ]
+}

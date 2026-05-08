@@ -1,0 +1,43 @@
+{
+  "itemName": "Laetum",
+  "itemSlug": "laetum",
+  "itemCategory": "Secondary",
+  "imageUrl": "https://cdn.warframestat.us/img/laetum-8a1b2c3d4e.png",
+  "builds": [
+    {
+      "id": "laetum-incarnon-crit",
+      "name": "Incarnon Void Beam — Crit Powerhouse",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Fill the Incarnon gauge by getting critical hits with the base pistol. Activate Incarnon mode for a powerful Void energy beam. The beam gains bonus damage per hit from all sources.",
+      "description": "The Laetum is one of the strongest Incarnon weapons in Warframe. In its base form it's a high-crit pistol. When the Incarnon gauge fills (via headshots or crits), it transforms into a Void energy beam that fires a seeking projectile capable of chain-killing entire rooms. Select Incarnon Evolution perks to maximize critical damage and add the Void damage bonus that makes it devastating against Sentients and all enemy types.",
+      "strengths": [
+        "Incarnon beam can chain-kill multiple enemies",
+        "Void damage ignores armor and resistances",
+        "Very high critical multiplier in Incarnon form",
+        "Headshots quickly charge the Incarnon gauge"
+      ],
+      "weaknesses": [
+        "Must charge gauge before accessing Incarnon form",
+        "Base pistol form is less impressive",
+        "Gauge drains when not in Incarnon form"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "slots": [
+          { "name": "Hornet Strike", "rank": 10, "maxRank": 10, "description": "+220% Base Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Galvanized Shot", "rank": 10, "maxRank": 10, "description": "+80% Status Chance, +40% damage per kill (stacks to 8)", "polarity": "Naramon", "cost": 14 },
+          { "name": "Barrel Diffusion", "rank": 5, "maxRank": 5, "description": "+120% Multishot", "polarity": "Naramon", "cost": 9 },
+          { "name": "Lethal Torrent", "rank": 5, "maxRank": 5, "description": "+60% Multishot, +60% Fire Rate", "polarity": "None", "cost": 7 },
+          { "name": "Primed Pistol Gambit", "rank": 10, "maxRank": 10, "description": "+187% Critical Chance", "polarity": "Madurai", "cost": 14 },
+          { "name": "Primed Target Cracker", "rank": 10, "maxRank": 10, "description": "+110% Critical Damage", "polarity": "Madurai", "cost": 14 },
+          { "name": "Pathogen Rounds", "rank": 5, "maxRank": 5, "description": "+90% Toxin Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Scorch", "rank": 5, "maxRank": 5, "description": "+60% Heat, +60% Status Chance", "polarity": "None", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Primed Heated Charge", "rank": 10, "maxRank": 10, "description": "+165% Heat Damage", "polarity": "None", "cost": 14 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

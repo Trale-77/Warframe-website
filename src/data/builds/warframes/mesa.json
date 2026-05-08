@@ -1,0 +1,47 @@
+{
+  "itemName": "Mesa Prime",
+  "itemSlug": "mesa-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/mesa-prime-ee42efa0ec.png",
+  "builds": [
+    {
+      "id": "mesa-peacemaker-nuke",
+      "name": "Peacemaker Nuke — Steel Path",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Activate Peacemaker and auto-aim at all enemies. Keep Shatter Shield up for near-invincibility.",
+      "description": "Mesa Prime is one of the strongest DPS frames in the game. Peacemaker auto-targets all enemies within range, dealing massive damage with scaling fire rate as enemies die. Shatter Shield absorbs up to 95% of incoming projectile damage, making you nearly invincible to ranged enemies. Max strength and secondary crit mods make Peacemaker one-shot most Steel Path enemies.",
+      "strengths": [
+        "Easiest high-damage frame to play — just activate Peacemaker",
+        "95% damage reduction from Shatter Shield vs projectiles",
+        "Auto-targeting removes need for precise aim",
+        "Decimates Corpus and Grineer content"
+      ],
+      "weaknesses": [
+        "Cannot move during Peacemaker",
+        "Less effective vs melee-only enemies",
+        "Requires good secondary weapon mods (they scale into Peacemaker)"
+      ],
+      "modLoadout": {
+        "totalCost": 76,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Continuity", "rank": 5, "maxRank": 5, "description": "+30% Ability Duration", "polarity": "Naramon", "cost": 7 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 },
+          { "name": "Hunter Adrenaline", "rank": 5, "maxRank": 5, "description": "3% Energy on health loss", "polarity": "Naramon", "cost": 6 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength, +10% Knockdown Resistance", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Guardian", "rank": 5, "description": "15% chance on being hit to grant +900 Armor for 20s" }
+        ]
+      }
+    }
+  ]
+}

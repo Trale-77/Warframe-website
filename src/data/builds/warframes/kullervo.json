@@ -1,0 +1,47 @@
+{
+  "itemName": "Kullervo",
+  "itemSlug": "kullervo",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/kullervo-acbdf7ea97.png",
+  "builds": [
+    {
+      "id": "kullervo-melee-berserker",
+      "name": "Wrathful Advance — Melee Berserker",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Use Wrathful Advance to teleport to an enemy and build Overguard. Collect Wraith charges by killing enemies. Use Collective Curse to transfer damage between enemies.",
+      "description": "Kullervo is a melee-focused berserker that excels at single-target and chain-kill scenarios. Wrathful Advance teleports him to an enemy and builds massive Overguard based on kills, making him nearly invincible while killing. Collective Curse links enemies so damage done to one is shared across all linked targets — a powerful AoE mechanic in disguise. High strength makes Overguard generation faster and Collective Curse deal more damage.",
+      "strengths": [
+        "Huge Overguard generation through melee kills",
+        "Collective Curse provides pseudo-AoE via linked targets",
+        "Wrathful Advance provides instant teleport CC",
+        "Excellent with high-status melee weapons"
+      ],
+      "weaknesses": [
+        "Requires melee-focused playstyle",
+        "Overguard drops when not actively killing",
+        "Less effective in ranged or area-denial scenarios"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "aura": "Steel Charge",
+        "slots": [
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction", "polarity": "Naramon", "cost": 10 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Fury", "rank": 5, "description": "24% chance on critical hit to gain +180% Melee Damage for 18s" }
+        ]
+      }
+    }
+  ]
+}

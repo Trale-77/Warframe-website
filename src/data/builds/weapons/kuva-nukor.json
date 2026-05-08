@@ -1,0 +1,44 @@
+{
+  "itemName": "Kuva Nukor",
+  "itemSlug": "kuva-nukor",
+  "itemCategory": "Secondary",
+  "imageUrl": "https://cdn.warframestat.us/img/kuva-nukor-2f8c9eba5c.png",
+  "builds": [
+    {
+      "id": "kuva-nukor-status-chain",
+      "name": "Status Chain Beam — Best Secondary",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Aim at one enemy and the beam automatically chains to 4 more. Stack multiple elemental status effects. Pair with Epitaph for Viral priming.",
+      "description": "The Kuva Nukor is widely considered the strongest secondary weapon in Warframe. Its beam chains to up to 5 enemies simultaneously and has a 50% base status chance per second. With the right elemental combination (Viral + Heat or Corrosive + Heat), it applies status effects to entire groups. Its combo multiplier increases multishot and beam count, making it even more devastating as you sustain fire. The Microwave augment adds a radiation AOE explosion on status-affected enemies.",
+      "strengths": [
+        "Chains to 5 enemies simultaneously",
+        "50% status chance per tick — fast status stacking",
+        "Combo mechanic increases projectile count",
+        "Best secondary for status-based builds"
+      ],
+      "weaknesses": [
+        "Low base damage — relies on status procs scaling",
+        "Short range beam with falloff",
+        "Requires combo building for max potential"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "slots": [
+          { "name": "Hornet Strike", "rank": 10, "maxRank": 10, "description": "+220% Base Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Barrel Diffusion", "rank": 5, "maxRank": 5, "description": "+120% Multishot", "polarity": "Naramon", "cost": 9 },
+          { "name": "Lethal Torrent", "rank": 5, "maxRank": 5, "description": "+60% Multishot, +60% Fire Rate", "polarity": "None", "cost": 7 },
+          { "name": "Galvanized Diffusion", "rank": 10, "maxRank": 10, "description": "+110% Multishot, +10% per kill stack for 20s", "polarity": "Naramon", "cost": 14 },
+          { "name": "Contagious Spread", "rank": 5, "maxRank": 5, "description": "+60% Heat, enemies dying to Heat procs spread the proc", "polarity": "Naramon", "cost": 9 },
+          { "name": "Pathogen Rounds", "rank": 5, "maxRank": 5, "description": "+90% Toxin Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Pistol Pestilence", "rank": 5, "maxRank": 5, "description": "+60% Toxin, +60% Status Chance", "polarity": "None", "cost": 9 },
+          { "name": "Scorch", "rank": 5, "maxRank": 5, "description": "+60% Heat, +60% Status Chance", "polarity": "None", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Primed Heated Charge", "rank": 10, "maxRank": 10, "description": "+165% Heat Damage", "polarity": "None", "cost": 14 },
+        "arcaneSockets": []
+      },
+      "notes": "Run Viral + Heat combination for maximum effectiveness. Epitaph as your secondary side-arm applies Viral primes so Nukor's Heat damage deals bonus damage vs Viral-primed enemies."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "itemName": "Rubico Prime",
+  "itemSlug": "rubico-prime",
+  "itemCategory": "Primary",
+  "imageUrl": "https://cdn.warframestat.us/img/rubico-prime-6d78bc91c9.png",
+  "builds": [
+    {
+      "id": "rubico-prime-headshot-sniper",
+      "name": "Headshot Crit Sniper — Eidolon Hunter",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Aim for headshots to trigger the Sniper Combo multiplier. Use Volt's Electric Shield to boost critical chance further. Pair with Rhino's Roar for bonus damage.",
+      "description": "Rubico Prime is the premier Eidolon hunting sniper rifle and top-tier DPS weapon for all content. With a 38% base critical chance and 8x critical multiplier at Combo x5, fully modded shots can deal millions of damage per bullet. It is the go-to choice for Eidolon hunts (Teralyst, Gantulyst, Hydrolyst) because its crit scaling surpasses all other primaries at high combo counts.",
+      "strengths": [
+        "Highest damage ceiling of any sniper rifle",
+        "Best weapon for Eidolon hunting",
+        "Insane headshot multiplier",
+        "Synergizes perfectly with Volt Electric Shield"
+      ],
+      "weaknesses": [
+        "Requires building combo for maximum damage",
+        "Bolt requires bullet travel time — not ideal for moving targets",
+        "Low ammo economy without Primed Rifle Ammo Mutation"
+      ],
+      "modLoadout": {
+        "totalCost": 80,
+        "aura": "Growing Power",
+        "slots": [
+          { "name": "Serration", "rank": 10, "maxRank": 10, "description": "+165% Base Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Split Chamber", "rank": 5, "maxRank": 5, "description": "+90% Multishot (fires 2 projectiles)", "polarity": "Naramon", "cost": 15 },
+          { "name": "Vital Sense", "rank": 5, "maxRank": 5, "description": "+120% Critical Damage", "polarity": "Naramon", "cost": 9 },
+          { "name": "Point Strike", "rank": 5, "maxRank": 5, "description": "+150% Critical Chance", "polarity": "Madurai", "cost": 9 },
+          { "name": "Hunter Munitions", "rank": 3, "maxRank": 3, "description": "30% chance on Critical Hit to apply Slash proc", "polarity": "Naramon", "cost": 7 },
+          { "name": "Vigilante Armaments", "rank": 5, "maxRank": 5, "description": "+60% Multishot, enhanced mod set bonus", "polarity": "Naramon", "cost": 9 },
+          { "name": "Hammer Shot", "rank": 4, "maxRank": 4, "description": "+40% Critical Damage, +80% Status Chance", "polarity": "Madurai", "cost": 12 },
+          { "name": "Primed Cryo Rounds", "rank": 10, "maxRank": 10, "description": "+165% Cold Damage", "polarity": "Naramon", "cost": 14 }
+        ],
+        "exilusSlot": { "name": "Primed Shred", "rank": 10, "maxRank": 10, "description": "+30% Fire Rate, +55% Punch Through", "polarity": "None", "cost": 16 },
+        "arcaneSockets": []
+      },
+      "notes": "Use Sharpshooter arcane for energy restoration on kill. Pair with Arcane Avenger on your Warframe for extra crit chance on hit."
+    }
+  ]
+}

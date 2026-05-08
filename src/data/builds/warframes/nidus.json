@@ -1,0 +1,47 @@
+{
+  "itemName": "Nidus Prime",
+  "itemSlug": "nidus-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/nidus-prime-e9a4e2ed69.png",
+  "builds": [
+    {
+      "id": "nidus-mutation-tank",
+      "name": "Mutation Stack — Immortal Tank",
+      "role": ["Tank", "DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Build Mutation stacks with Virulence. At 10+ stacks you gain Undying (revive from death for free once). Parasitic Link transfers damage to an enemy.",
+      "description": "Nidus Prime is one of the most durable frames in the game. His Mutation stacks provide passive regeneration after 3 seconds without taking damage, and at 10+ stacks he becomes completely immortal (Undying proc). Virulence deals massive scaling damage as stacks increase. The more stacks you have, the harder you hit and the harder you are to kill. High range ensures Larva pulls as many enemies as possible for stacking.",
+      "strengths": [
+        "Functionally immortal at 10+ Mutation stacks",
+        "Health regeneration based on stacks",
+        "Virulence damage scales into Steel Path",
+        "Parasitic Link makes any enemy absorb damage for you"
+      ],
+      "weaknesses": [
+        "Requires initial ramp-up to build stacks",
+        "Stacks lost on death (must rebuild)",
+        "Less effective in very low-enemy-count missions"
+      ],
+      "modLoadout": {
+        "totalCost": 70,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Umbral Vitality", "rank": 5, "maxRank": 5, "description": "+770% Health, +22% Tau Resistance", "polarity": "Madurai", "cost": 18 },
+          { "name": "Umbral Fiber", "rank": 5, "maxRank": 5, "description": "+110% Armor, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Augur Reach", "rank": 5, "maxRank": 5, "description": "+30% Ability Range", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Grace", "rank": 5, "description": "6% chance on being hit to regenerate 4% Health/second for 9s" }
+        ]
+      }
+    }
+  ]
+}

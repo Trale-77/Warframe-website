@@ -1,0 +1,47 @@
+{
+  "itemName": "Volt Prime",
+  "itemSlug": "volt-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/volt-prime-4c04e80c26.png",
+  "builds": [
+    {
+      "id": "volt-speedrun",
+      "name": "Speed Nuke — Speedrun & ESO",
+      "role": ["DPS", "Speedrun", "Endgame"],
+      "difficulty": "Expert",
+      "formaCount": 5,
+      "playstyle": "Cast Speed to rush through levels and boost attack speed. Use Electric Shield to buff primary weapons with 100% additive critical chance.",
+      "description": "Volt Prime is the fastest frame in the game and a staple for speedrunning and Elite Sanctuary Onslaught (ESO). Electric Shield adds +100% critical chance to bullets that pass through it, which stacks multiplicatively with weapon mods. Two shields placed back-to-back give any weapon absurd crit numbers. Speed is the best buff for fast-moving squads. Discharge strips shields and primes for massive damage combos.",
+      "strengths": [
+        "Fastest movement frame — Speed stacks with Archwing mods",
+        "Electric Shield adds 100% additive Crit Chance to projectiles",
+        "Discharge strips Corpus shields and stuns everything",
+        "Stacked shields turn any weapon into a crit monster"
+      ],
+      "weaknesses": [
+        "Relatively squishy without tank mods",
+        "Speed can be disorienting for squadmates",
+        "Optimal shield placement requires practice"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "aura": "Sprint Boost",
+        "slots": [
+          { "name": "Continuity", "rank": 5, "maxRank": 5, "description": "+30% Ability Duration", "polarity": "Naramon", "cost": 7 },
+          { "name": "Constitution", "rank": 5, "maxRank": 5, "description": "+28% Ability Duration, +40% Knockdown Recovery", "polarity": "Naramon", "cost": 9 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Vitality", "rank": 10, "maxRank": 10, "description": "+440% Health", "polarity": "Vazarin", "cost": 14 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength, +10% Knockdown Resistance", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Avenger", "rank": 5, "description": "21% chance on being hit to gain +45% Critical Chance for 12s" }
+        ]
+      }
+    }
+  ]
+}

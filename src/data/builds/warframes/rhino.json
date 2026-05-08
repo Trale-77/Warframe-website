@@ -1,0 +1,47 @@
+{
+  "itemName": "Rhino Prime",
+  "itemSlug": "rhino-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/rhino-prime-9aeec49f82.png",
+  "builds": [
+    {
+      "id": "rhino-iron-skin-tank",
+      "name": "Iron Skin Tank — Beginner Friendly",
+      "role": ["Tank", "Beginner"],
+      "difficulty": "Beginner",
+      "formaCount": 2,
+      "playstyle": "Cast Iron Skin before engaging enemies. Roar to buff team damage. Stomp to CC large groups.",
+      "description": "Rhino is the ultimate beginner tank. Iron Skin absorbs all damage until it breaks, giving you a massive buffer to survive any mission. High Strength makes Iron Skin absorb more damage and makes Roar give bigger damage buffs to the entire team. This build works from early MR through Steel Path.",
+      "strengths": [
+        "Extremely forgiving for new players",
+        "Roar provides huge team-wide damage buff",
+        "Iron Skin absorbs all damage types",
+        "Stomps CC the entire room for easy kills"
+      ],
+      "weaknesses": [
+        "Relies on recasting Iron Skin regularly",
+        "Low mobility compared to other tanks",
+        "Energy hungry without efficiency mods"
+      ],
+      "modLoadout": {
+        "totalCost": 68,
+        "aura": "Steel Charge",
+        "slots": [
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Vitality", "rank": 10, "maxRank": 10, "description": "+440% Health (improves Iron Skin absorb on cast)", "polarity": "Vazarin", "cost": 14 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range (better Stomp coverage)", "polarity": "Naramon", "cost": 9 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Guardian", "rank": 5, "description": "15% chance on hit to gain +900 Armor for 20s" }
+        ]
+      }
+    }
+  ]
+}

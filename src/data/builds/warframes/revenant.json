@@ -1,0 +1,47 @@
+{
+  "itemName": "Revenant Prime",
+  "itemSlug": "revenant-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/revenant-prime-bf90fb3c1d.png",
+  "builds": [
+    {
+      "id": "revenant-mesmer-skin",
+      "name": "Mesmer Skin Immortal",
+      "role": ["Tank", "DPS", "Endgame"],
+      "difficulty": "Beginner",
+      "formaCount": 2,
+      "playstyle": "Cast Mesmer Skin before engaging. It blocks all damage and reflects it back as health orbs. Danse Macabre spins and deals damage in all directions.",
+      "description": "Revenant Prime's Mesmer Skin makes him one of the easiest frames to keep alive — it blocks all incoming damage while active (consuming charges instead) and converts that blocked damage into Sentient damage that ignores resistances. High strength increases the number of charges on Mesmer Skin. Danse Macabre spins dealing damage in all directions with life steal. This build is great for players who want survivability with minimal setup.",
+      "strengths": [
+        "Mesmer Skin blocks all damage regardless of type",
+        "Danse Macabre has built-in life steal",
+        "Enthrall converts enemies to allies",
+        "Extremely easy to keep alive at all content levels"
+      ],
+      "weaknesses": [
+        "Danse Macabre requires you to stand still",
+        "Enthralled enemies are fragile",
+        "Less damage than dedicated DPS frames"
+      ],
+      "modLoadout": {
+        "totalCost": 66,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Vitality", "rank": 10, "maxRank": 10, "description": "+440% Health", "polarity": "Vazarin", "cost": 14 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Hunter Adrenaline", "rank": 5, "maxRank": 5, "description": "3% Energy on health loss", "polarity": "Naramon", "cost": 6 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Guardian", "rank": 5, "description": "15% chance on hit to gain +900 Armor for 20s" }
+        ]
+      }
+    }
+  ]
+}

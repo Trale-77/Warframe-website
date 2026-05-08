@@ -1,0 +1,43 @@
+{
+  "itemName": "Stropha",
+  "itemSlug": "stropha",
+  "itemCategory": "Melee",
+  "imageUrl": "https://cdn.warframestat.us/img/stropha-7c56cbe24a.png",
+  "builds": [
+    {
+      "id": "stropha-gunblade-nuke",
+      "name": "Gunblade Heavy Attack — One-Shot Build",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Build combo to x12, then heavy attack for a massive shotgun blast. Combine with Blood Rush and Weeping Wounds for extreme scaling. Resets combo counter on heavy attack — repeat.",
+      "description": "The Stropha is a gunblade that fires a powerful point-blank shotgun blast on heavy attack. Unlike most melee weapons, its heavy attack is instantaneous and fires in a cone, hitting multiple targets at once. At maximum combo (x12), a heavy attack can one-shot Steel Path enemies. Combine with Volt's Electric Shield for bonus critical hits on the projectile.",
+      "strengths": [
+        "Heavy attack fires a shotgun blast with no windup",
+        "Hits multiple targets in a cone",
+        "Extreme one-hit damage at max combo",
+        "Works through walls and obstacles"
+      ],
+      "weaknesses": [
+        "Must build combo before heavy attacking",
+        "Short range — requires close combat",
+        "Heavy attack resets combo counter"
+      ],
+      "modLoadout": {
+        "totalCost": 78,
+        "slots": [
+          { "name": "Sacrificial Steel", "rank": 5, "maxRank": 5, "description": "+220% Critical Chance, +25% per Sacrificial Set stack", "polarity": "Madurai", "cost": 16 },
+          { "name": "Sacrificial Pressure", "rank": 5, "maxRank": 5, "description": "+165% Damage, increases Sacrificial Set bonus", "polarity": "Madurai", "cost": 14 },
+          { "name": "Organ Shatter", "rank": 5, "maxRank": 5, "description": "+90% Critical Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Weeping Wounds", "rank": 5, "maxRank": 5, "description": "+20% Status Chance per Combo Multiplier", "polarity": "Naramon", "cost": 9 },
+          { "name": "Condition Overload", "rank": 3, "maxRank": 3, "description": "+120% Damage per unique Status effect on target", "polarity": "Madurai", "cost": 11 },
+          { "name": "Primed Fever Strike", "rank": 10, "maxRank": 10, "description": "+165% Toxin Damage", "polarity": "Naramon", "cost": 14 },
+          { "name": "Voltaic Strike", "rank": 5, "maxRank": 5, "description": "+60% Electricity, +60% Status Chance", "polarity": "None", "cost": 9 },
+          { "name": "Amalgam Organ Shatter", "rank": 5, "maxRank": 5, "description": "+85% Critical Damage, +50% Heavy Attack Wind-Up Speed", "polarity": "Madurai", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Dispatch Overdrive", "rank": 3, "maxRank": 3, "description": "+30% Sprint Speed on kill", "polarity": "None", "cost": 6 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

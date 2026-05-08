@@ -1,0 +1,47 @@
+{
+  "itemName": "Gara Prime",
+  "itemSlug": "gara-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/gara-prime-07e4d0a73e.png",
+  "builds": [
+    {
+      "id": "gara-splinter-storm",
+      "name": "Splinter Storm — Armor Strip + Damage",
+      "role": ["DPS", "Support"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Cast Splinter Storm to gain damage reduction and a reflect. Cast Vitrify + Shatter Shield to strip armor from all enemies in range. Kill everything with buffed Splinter Storm damage.",
+      "description": "Gara Prime is a top-tier armor-stripping frame. Mass Vitrify encases all enemies in glass, and Shatter Shield detonates it dealing Shatter damage (ignores armor) and applying a 100% armor strip at high strength. Splinter Storm gives 90% damage reduction and deals damage based on how much damage you have taken — it rewards taking hits, making Gara more dangerous the more enemies there are.",
+      "strengths": [
+        "100% armor strip via Vitrify + Shatter Shield combo",
+        "Splinter Storm provides 90% damage reduction",
+        "Shatter Shield reflects projectile damage to enemies",
+        "Works on all enemy factions"
+      ],
+      "weaknesses": [
+        "Requires learning the Vitrify + Shatter combo timing",
+        "Lower DPS than Saryn or Octavia",
+        "Vitrify blocks movement through the glass wall"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range (better Vitrify coverage)", "polarity": "Naramon", "cost": 9 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction (stacks with Splinter Storm)", "polarity": "Naramon", "cost": 10 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Guardian", "rank": 5, "description": "15% chance on hit to gain +900 Armor for 20s" }
+        ]
+      }
+    }
+  ]
+}

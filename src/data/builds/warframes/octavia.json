@@ -1,0 +1,47 @@
+{
+  "itemName": "Octavia Prime",
+  "itemSlug": "octavia-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/octavia-prime-84eb3d6a1c.png",
+  "builds": [
+    {
+      "id": "octavia-mallet-nuke",
+      "name": "Mallet Nuke — Unlimited Damage",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Place Mallet near enemies and activate Resonator to make Mallet mobile. Enemies shoot at Mallet, which absorbs and amplifies all damage back at them — infinitely scaling.",
+      "description": "Octavia Prime is considered one of the most powerful frames for endurance runs because her Mallet absorbs damage from enemies and returns it to them — amplified. The damage Mallet deals is based on how much damage it absorbs multiplied by Malefic Force (strength). In long runs, Mallet becomes capable of deleting Steel Path level 9999 enemies instantly. Resonator makes Mallet mobile, keeping enemies grouped and maximizing damage return.",
+      "strengths": [
+        "Theoretically infinite damage scaling — the longer the run, the stronger Mallet becomes",
+        "Invisible while crouching and moving to the beat (Nocturne)",
+        "Resonator CC groups enemies around a rolling orb",
+        "Can solo any endless content given enough time"
+      ],
+      "weaknesses": [
+        "Complex setup — requires beat timing for optimal buffs",
+        "Mallet can be killed if not repositioned",
+        "Slow ramp-up in early waves"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "aura": "Growing Power",
+        "slots": [
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Nullifier", "rank": 5, "description": "45% chance to resist a Magnetic Status Effect" }
+        ]
+      }
+    }
+  ]
+}

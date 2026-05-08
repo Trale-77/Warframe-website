@@ -1,0 +1,47 @@
+{
+  "itemName": "Wisp",
+  "itemSlug": "wisp",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/wisp-3b2da2b1aa.png",
+  "builds": [
+    {
+      "id": "wisp-mote-support",
+      "name": "Mote Support — Team Carry",
+      "role": ["Support", "Utility"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Drop Motes at the start of each room. Breach Surge to amplify weapon damage. Sol Gate for emergency damage.",
+      "description": "Wisp is the premier support frame in Warframe. Her Reservoir motes passively buff the entire squad — Haste motes increase fire rate and movement speed, Vitality motes increase max health and add a HoT, and Shock motes chain electricity between enemies. High duration keeps motes lasting all mission. Breach Surge is a hidden gem that makes weapon hits create a surge that chains damage between enemies for massive multiplied damage.",
+      "strengths": [
+        "Strongest passive team buffs in the game",
+        "Haste mote fire rate buff scales into any weapon build",
+        "Breach Surge synergizes with any weapon",
+        "Invisible while airborne — great survivability"
+      ],
+      "weaknesses": [
+        "Vulnerable on the ground without positioning",
+        "Motes don't follow the team — must be replanted",
+        "Less effective in solo play than team play"
+      ],
+      "modLoadout": {
+        "totalCost": 72,
+        "aura": "Growing Power",
+        "slots": [
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Constitution", "rank": 5, "maxRank": 5, "description": "+28% Ability Duration, +40% Knockdown Recovery", "polarity": "Naramon", "cost": 9 },
+          { "name": "Narrow Minded", "rank": 10, "maxRank": 10, "description": "+99% Ability Duration, -66% Ability Range", "polarity": "Naramon", "cost": 16 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Blind Rage", "rank": 5, "maxRank": 10, "description": "+55% Ability Strength, -30% Ability Efficiency", "polarity": "Madurai", "cost": 9 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type", "polarity": "Naramon", "cost": 10 }
+        ],
+        "exilusSlot": { "name": "Power Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Strength", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy" },
+          { "name": "Arcane Blessing", "rank": 5, "description": "On Health Orb pickup, gain +180 Max Health for 60s, stacking up to 900" }
+        ]
+      }
+    }
+  ]
+}

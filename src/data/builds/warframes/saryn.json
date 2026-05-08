@@ -1,0 +1,82 @@
+{
+  "itemName": "Saryn Prime",
+  "itemSlug": "saryn-prime",
+  "itemCategory": "Warframe",
+  "imageUrl": "https://cdn.warframestat.us/img/saryn-prime-01a8addf96.png",
+  "builds": [
+    {
+      "id": "saryn-spore-spam-steel-path",
+      "name": "Spore Spam — Steel Path DPS",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 5,
+      "playstyle": "Cast Spores on one enemy, pop them with Molt or Miasma to spread, then let the damage scale infinitely.",
+      "description": "The definitive Saryn build for Steel Path survival and endurance runs. The core loop is casting Spores on a single target, then using Molt or weapon shots to pop them and spread spores to every enemy in range. Spore damage scales with the number of infected enemies, making large groups incredibly dangerous. Overextended is key — the range loss is mitigated by the Spore chain-spread mechanic and you don't need strength for Spores to scale well.",
+      "strengths": [
+        "Massive AoE damage that scales with enemy count",
+        "Excellent for Infested, Corpus, and Grineer factions",
+        "Near-endless energy via Molt absorb and kills",
+        "Dominates Disruption and Endless Survival missions"
+      ],
+      "weaknesses": [
+        "Requires initial ramp-up time to spread spores",
+        "Less effective in low-density or small rooms",
+        "Overextended reduces strength (weaker Miasma)"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "aura": "Growing Power",
+        "slots": [
+          { "name": "Primed Continuity", "rank": 10, "maxRank": 10, "description": "+55% Ability Duration", "polarity": "Naramon", "cost": 14 },
+          { "name": "Overextended", "rank": 5, "maxRank": 5, "description": "+90% Ability Range, -60% Ability Strength", "polarity": "Naramon", "cost": 9 },
+          { "name": "Augur Reach", "rank": 5, "maxRank": 5, "description": "+30% Ability Range", "polarity": "Madurai", "cost": 9 },
+          { "name": "Transient Fortitude", "rank": 5, "maxRank": 5, "description": "+55% Ability Strength, -27.5% Ability Duration", "polarity": "Madurai", "cost": 9 },
+          { "name": "Umbral Intensify", "rank": 5, "maxRank": 5, "description": "+44% Ability Strength, +22% Tau Resistance", "polarity": "Madurai", "cost": 16 },
+          { "name": "Adaptation", "rank": 10, "maxRank": 10, "description": "Up to 90% Damage Reduction based on damage type received", "polarity": "Naramon", "cost": 10 },
+          { "name": "Equilibrium", "rank": 5, "maxRank": 5, "description": "Health orbs restore Energy and vice versa", "polarity": "Naramon", "cost": 6 },
+          { "name": "Primed Flow", "rank": 10, "maxRank": 10, "description": "+275% Energy Max", "polarity": "Naramon", "cost": 16 }
+        ],
+        "exilusSlot": { "name": "Cunning Drift", "rank": 3, "maxRank": 3, "description": "+15% Ability Range, +12% Slide", "polarity": "None", "cost": 4 },
+        "arcaneSockets": [
+          { "name": "Arcane Energize", "rank": 5, "description": "60% chance on energy pickup to grant 150 Energy to self and nearby allies" },
+          { "name": "Arcane Molt Augmented", "rank": 5, "description": "On Molt, gain 120% Ability Strength for 30 seconds" }
+        ]
+      }
+    },
+    {
+      "id": "saryn-beginner",
+      "name": "Budget Saryn — No Primed Mods",
+      "role": ["DPS", "Beginner"],
+      "difficulty": "Beginner",
+      "formaCount": 2,
+      "playstyle": "Same Spore-spreading loop but more accessible for newer players.",
+      "description": "A budget-friendly Saryn build that doesn't require rare primed mods. Continuity and Blind Rage cover the duration and strength needs, while Stretch and Overextended provide solid range. Less optimized than the primed version but very effective for all Steel Path content below level 200.",
+      "strengths": [
+        "No rare primed mods required",
+        "Easy to build for new players",
+        "Still very effective in standard missions"
+      ],
+      "weaknesses": [
+        "Less efficient energy economy",
+        "Lower damage ceiling than optimized builds",
+        "Falls off at very high enemy levels"
+      ],
+      "modLoadout": {
+        "totalCost": 64,
+        "aura": "Corrosive Projection",
+        "slots": [
+          { "name": "Continuity", "rank": 5, "maxRank": 5, "description": "+30% Ability Duration", "polarity": "Naramon", "cost": 7 },
+          { "name": "Overextended", "rank": 5, "maxRank": 5, "description": "+90% Ability Range, -60% Ability Strength", "polarity": "Naramon", "cost": 9 },
+          { "name": "Blind Rage", "rank": 10, "maxRank": 10, "description": "+99% Ability Strength, -55% Ability Efficiency", "polarity": "Madurai", "cost": 16 },
+          { "name": "Fleeting Expertise", "rank": 4, "maxRank": 4, "description": "+60% Ability Efficiency, -60% Ability Duration", "polarity": "Naramon", "cost": 10 },
+          { "name": "Stretch", "rank": 5, "maxRank": 5, "description": "+45% Ability Range", "polarity": "Naramon", "cost": 9 },
+          { "name": "Intensify", "rank": 5, "maxRank": 5, "description": "+30% Ability Strength", "polarity": "Madurai", "cost": 9 },
+          { "name": "Vitality", "rank": 10, "maxRank": 10, "description": "+440% Health", "polarity": "Vazarin", "cost": 14 },
+          { "name": "Redirection", "rank": 10, "maxRank": 10, "description": "+440% Shield Capacity", "polarity": "Vazarin", "cost": 14 }
+        ],
+        "exilusSlot": null,
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

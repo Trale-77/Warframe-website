@@ -1,0 +1,43 @@
+{
+  "itemName": "Felarx",
+  "itemSlug": "felarx",
+  "itemCategory": "Primary",
+  "imageUrl": "https://cdn.warframestat.us/img/felarx-9b2c3d4e5f.png",
+  "builds": [
+    {
+      "id": "felarx-incarnon-shotgun",
+      "name": "Incarnon Shotgun — Room Clear",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 3,
+      "playstyle": "Hipfire to charge Incarnon gauge rapidly. Activate Incarnon for a massive damage burst mode shotgun. Select perks for maximum critical bonus damage.",
+      "description": "The Felarx is an Incarnon shotgun that transforms from a standard double-barrel shotgun into a devastating energy weapon. In Incarnon mode, it fires a spread of high-damage Void pellets with exceptional critical stats. Its base form has high enough damage to farm effectively, and Incarnon form elevates it to room-clearing territory. Strong in both star chart and Steel Path content.",
+      "strengths": [
+        "Excellent Incarnon transformation DPS",
+        "Wide pellet spread covers large areas",
+        "High ammo regeneration in Incarnon form",
+        "Works well with any Warframe"
+      ],
+      "weaknesses": [
+        "Hipfire charges gauge — requires different aim style",
+        "Pellet spread reduces effective range",
+        "Base form less impressive than Incarnon form"
+      ],
+      "modLoadout": {
+        "totalCost": 74,
+        "slots": [
+          { "name": "Primed Point Blank", "rank": 10, "maxRank": 10, "description": "+165% Shotgun Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Galvanized Hell", "rank": 10, "maxRank": 10, "description": "+110% Multishot, bonus per kill", "polarity": "Madurai", "cost": 14 },
+          { "name": "Primed Ravage", "rank": 10, "maxRank": 10, "description": "+110% Critical Damage", "polarity": "Madurai", "cost": 14 },
+          { "name": "Primed Charged Shell", "rank": 10, "maxRank": 10, "description": "+165% Electricity", "polarity": "Naramon", "cost": 14 },
+          { "name": "Contagious Spread", "rank": 5, "maxRank": 5, "description": "+60% Heat", "polarity": "Naramon", "cost": 9 },
+          { "name": "Chilling Grasp", "rank": 5, "maxRank": 5, "description": "+60% Cold, +60% Status Chance", "polarity": "None", "cost": 9 },
+          { "name": "Seeking Fury", "rank": 5, "maxRank": 5, "description": "+40% Reload Speed, +2.1 Punch Through", "polarity": "Naramon", "cost": 9 },
+          { "name": "Blaze", "rank": 5, "maxRank": 5, "description": "+60% Heat, +60% Fire Rate", "polarity": "None", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Tactical Pump", "rank": 5, "maxRank": 5, "description": "+60% Reload Speed while sliding", "polarity": "None", "cost": 9 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}

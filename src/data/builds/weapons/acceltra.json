@@ -1,0 +1,43 @@
+{
+  "itemName": "Acceltra",
+  "itemSlug": "acceltra",
+  "itemCategory": "Primary",
+  "imageUrl": "https://cdn.warframestat.us/img/acceltra-f87797699a.png",
+  "builds": [
+    {
+      "id": "acceltra-crit-dps",
+      "name": "Crit Rocket Barrage — Gauss Signature",
+      "role": ["DPS", "Endgame"],
+      "difficulty": "Intermediate",
+      "formaCount": 4,
+      "playstyle": "Sprint to reload faster (use Gauss for extreme fire rate and reload). Fire bursts at enemy groups — rockets explode on impact with AoE. Lead targets slightly due to travel time.",
+      "description": "The Acceltra is Gauss's signature weapon — when used by Gauss, it gets +30% fire rate and faster reload. Even without Gauss, it's a top-tier primary that fires micro rockets with explosive radius, making it exceptionally effective in crowded missions. Its 32% base crit chance scales to devastating numbers with Point Strike and Vital Sense. The rockets have a 3-meter explosion radius making precision less critical in dense groups.",
+      "strengths": [
+        "+30% Fire Rate when used by Gauss",
+        "3-meter explosion radius hits multiple enemies",
+        "Excellent ammo economy with Vigilante Supplies",
+        "Very high sustained DPS for a primary rifle"
+      ],
+      "weaknesses": [
+        "Self-damage from nearby explosions (roll to reload safely)",
+        "Travel time on rockets requires leading targets",
+        "Less effective at very long range"
+      ],
+      "modLoadout": {
+        "totalCost": 76,
+        "slots": [
+          { "name": "Serration", "rank": 10, "maxRank": 10, "description": "+165% Base Damage", "polarity": "Madurai", "cost": 16 },
+          { "name": "Split Chamber", "rank": 5, "maxRank": 5, "description": "+90% Multishot", "polarity": "Naramon", "cost": 15 },
+          { "name": "Point Strike", "rank": 5, "maxRank": 5, "description": "+150% Critical Chance", "polarity": "Madurai", "cost": 9 },
+          { "name": "Vital Sense", "rank": 5, "maxRank": 5, "description": "+120% Critical Damage", "polarity": "Naramon", "cost": 9 },
+          { "name": "Hunter Munitions", "rank": 3, "maxRank": 3, "description": "30% chance on Crit to apply Slash proc", "polarity": "Naramon", "cost": 7 },
+          { "name": "Primed Cryo Rounds", "rank": 10, "maxRank": 10, "description": "+165% Cold Damage", "polarity": "Naramon", "cost": 14 },
+          { "name": "Hellfire", "rank": 5, "maxRank": 5, "description": "+90% Heat Damage", "polarity": "Madurai", "cost": 9 },
+          { "name": "Vigilante Armaments", "rank": 5, "maxRank": 5, "description": "+60% Multishot, enhanced mod set bonus", "polarity": "Naramon", "cost": 9 }
+        ],
+        "exilusSlot": { "name": "Primed Fast Hands", "rank": 10, "maxRank": 10, "description": "+55% Reload Speed", "polarity": "None", "cost": 14 },
+        "arcaneSockets": []
+      }
+    }
+  ]
+}
